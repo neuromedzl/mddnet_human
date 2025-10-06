@@ -1,0 +1,46 @@
+# Bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+
+# Environments
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Logs and tmp
+*.log
+logs/
+.tmp/
+.cache/
+*.out
+*.err
+slurm-*.out
+
+# Data and results
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.gz
+*.zip
+
+# Models and weights
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Results / plots
+results/
+figures/
+plots/
+
+# IDEs
+.vscode/
+.idea/
