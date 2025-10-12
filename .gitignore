@@ -1,46 +1,19 @@
-# Bytecode
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.so
+*$py.class
 
-# Environments
-.venv/
-venv/
+# Environment
+.env
+.venv
 env/
-.ipynb_checkpoints/
+venv/
 
-# Logs and tmp
-*.log
-logs/
-.tmp/
-.cache/
-*.out
-*.err
-slurm-*.out
+# Data and Logs - VERY IMPORTANT
+/_logs/
+/data/processed/
 
-# Data and results
-data/
-datasets/
-*.csv
-*.tsv
-*.parquet
-*.xlsx
-*.gz
-*.zip
-
-# Models and weights
-*.h5
-*.pt
-*.pth
-*.ckpt
-*.onnx
-
-# Results / plots
-results/
-figures/
-plots/
-
-# IDEs
+# IDE and OS files
 .vscode/
 .idea/
+*.DS_Store
