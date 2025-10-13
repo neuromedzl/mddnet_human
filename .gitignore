@@ -17,3 +17,6 @@ venv/
 .vscode/
 .idea/
 *.DS_Store
+!/_logs/mdd_net_model_human/
+!/_logs/mdd_net_model_human/
+*.h5
